@@ -1,0 +1,27 @@
+# Architecture - Krikbuzz Live
+
+## Overview
+Krikbuzz Live is a mobile-first web app for live cricket scores.
+
+## Structure
+- `index.html` - Main UI, match cards, live score view
+- `README.md` - Project documentation
+- `ARCHITECTURE.md` - System design
+
+## Data Flow
+1. User opens the app
+2. App loads match data (mock data / API ready structure)
+3. UI renders live, upcoming, and completed matches
+4. Score updates refresh the match cards
+
+## Design Decisions
+- Simple HTML, CSS, JavaScript for fast loading
+- Mobile-first design because most fans check scores on phones
+- Card-based UI for clear score reading
+
+## Future Architecture
+- Frontend: React
+- Backend: Node.js API
+- Real-time: WebSockets for ball-by-ball updates
+- Database: MongoDB for users and favourite teams
+- Deployment: Vercel
